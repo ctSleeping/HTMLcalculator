@@ -1,0 +1,51 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laskukone</title>
+
+<script src="toinenlaskukone.js" defer></script>
+<link rel="stylesheet" href="toinenlaskukone.css">
+
+</head> <body>
+<div class="laskukone">
+
+    <table>
+
+        <tr>
+            <td>
+                Luku 1
+                <br>
+                <input type="number" id="luku1">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                Luku 2
+                <br>
+                <input type="number" id="luku2">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <select name="Funktio" id="funktio">
+                    <option value="plus">Plus</option>
+                    <option value="minus">Minus</option>
+                    <option value="kerto">Multiplication</option>
+                    <option value="jako">Division</option>
+                </select>
+
+                <button onclick="laske()">Calculate</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <p id="tulos"></p>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body> </html>
